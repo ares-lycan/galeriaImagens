@@ -54,6 +54,13 @@ nav a:hover{
     color:black;
     background-color:chartreuse;
 }
+
+.Bem-vindo > p{
+    text-align: center;
+    font-size: 50px;
+    background-color:aqua;
+    padding: 25px;
+}
 .contender{
     display:flex;
     padding: 1%;
@@ -78,6 +85,7 @@ nav a:hover{
     border-radius: 10px;
     padding:9px;
 }
+
 .intem-caixa01{
     text-align: justify;
 }
@@ -89,7 +97,7 @@ nav a:hover{
     opacity: 0.2;
     transition: opacity 0.3s ease-in-out;
 }
-.item img:hover{
+.item > img:hover{
     opacity:1;    
 }
 .action{
@@ -101,8 +109,11 @@ nav a:hover{
 .action-img{
     margin-top:10px ;
     width: 60px;
-    
+   opacity: 0.3;
 }
+
+    
+
 footer{
     background-color: aqua;
     padding:20px;
